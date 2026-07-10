@@ -1,0 +1,1004 @@
+{
+  "users": [
+    {
+      "id": "admin_1",
+      "name": "Chief Admin",
+      "email": "admin@foodiefast.com",
+      "passwordHash": "$2b$10$hcihtprbJQ3hitw7oyTkIuVx8/QPIi8m0RxrQdTZ/78R9sN/KRGe2",
+      "role": "admin",
+      "createdAt": "2026-07-06T12:57:27.212Z"
+    },
+    {
+      "id": "cust_1",
+      "name": "Demo Customer",
+      "email": "user@foodiefast.com",
+      "passwordHash": "$2b$10$hcihtprbJQ3hitw7oyTkIuTyHJepwdfaaYkE0RJ2dVTOPsciTdn5y",
+      "role": "customer",
+      "createdAt": "2026-07-06T12:57:27.351Z"
+    },
+    {
+      "id": "u_6jhedix",
+      "name": "Ram",
+      "email": "ram@gamil.com",
+      "passwordHash": "$2b$10$Y0aiNDnrf/4xx4NdcKpJZ.aWd/uHY65UuQJYiLMYX9piUEh1mQMwG",
+      "role": "customer",
+      "createdAt": "2026-07-06T12:58:22.444Z"
+    },
+    {
+      "id": "u_t2cjuwz",
+      "name": "ram",
+      "email": "ram@gmail.com",
+      "passwordHash": "$2b$10$.ZHKZihdsoUaS9ZiV50Vq.0vLNY5oSV5cYhFCStTACSjTQIW/I1OO",
+      "role": "customer",
+      "createdAt": "2026-07-06T13:25:58.847Z"
+    },
+    {
+      "id": "u_ild8cq1",
+      "name": "ram",
+      "email": "ram12@gmail.com",
+      "passwordHash": "$2b$10$qrqZxPh3LsXmL3i6qfIC7uhdsdsWq7FPEk1rpDa8Q.IAWfS9Hd/lq",
+      "role": "customer",
+      "createdAt": "2026-07-06T13:30:15.022Z"
+    },
+    {
+      "id": "u_ifepfuc",
+      "name": "priya",
+      "email": "priya@gmail.com",
+      "passwordHash": "$2b$10$syJT7wQRO4atkevl8HUk0OZdz2eYAexDFMnV2e105x/B65ihzy6BC",
+      "role": "customer",
+      "createdAt": "2026-07-06T13:39:12.270Z"
+    },
+    {
+      "id": "u_ia6k9xf",
+      "name": "dharshini",
+      "email": "dha12@gmail.com",
+      "passwordHash": "$2b$10$IOZWjXQ611VCnizZQK4oluWRUDW.qbaA7HiENgL7qI/p3nt28WiFi",
+      "role": "customer",
+      "createdAt": "2026-07-06T15:51:43.992Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_1",
+      "name": "Burgers & Wraps",
+      "slug": "burgers-wraps",
+      "description": "Gourmet burgers and delicious toasted wraps."
+    },
+    {
+      "id": "cat_2",
+      "name": "Pizzas & Pastas",
+      "slug": "pizzas-pastas",
+      "description": "Freshly baked pizzas and rich Italian pastas."
+    },
+    {
+      "id": "cat_3",
+      "name": "Indian Classics",
+      "slug": "indian-classics",
+      "description": "Authentic rich curries, biryanis, and clay-oven breads."
+    },
+    {
+      "id": "cat_4",
+      "name": "Chinese & Starters",
+      "slug": "chinese-starters",
+      "description": "Fiery street noodles, dim sums, and crispy appetizers."
+    },
+    {
+      "id": "cat_5",
+      "name": "Desserts & Drinks",
+      "slug": "desserts-drinks",
+      "description": "Decadent sweets, cooling shakes, and refreshing mocktails."
+    },
+    {
+      "id": "cat_6",
+      "name": "Healthy Foods",
+      "slug": "healthy-foods",
+      "description": "Fresh organic salads, high-protein keto bowls, and cold-pressed juices."
+    }
+  ],
+  "foodItems": [
+    {
+      "id": "food_1",
+      "name": "Maharaja Veg Burger",
+      "description": "Double-decker crispy mixed vegetable patty layered with fresh lettuce, onions, juicy tomatoes, and our signature spicy mayo sauce in toasted sesame buns.",
+      "price": 189,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80",
+      "category": "burgers-wraps",
+      "ingredients": [
+        "Potato & Veg Patty",
+        "Sesame Bun",
+        "Lettuce",
+        "Tomato",
+        "Onion",
+        "Spicy Mayo",
+        "Cheese Slice"
+      ],
+      "prepTime": 12,
+      "isBestSeller": true,
+      "createdAt": "2026-07-06T12:56:18.230Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_2",
+      "name": "Crispy Double Chicken Burger",
+      "description": "Two crispy golden-fried chicken breasts stacked high with pickles, cheddar cheese, and custom garlic herb spread.",
+      "price": 249,
+      "image": "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?w=600&auto=format&fit=crop&q=80",
+      "category": "burgers-wraps",
+      "ingredients": [
+        "Crispy Chicken Breasts",
+        "Brioche Bun",
+        "Pickles",
+        "Cheddar Cheese",
+        "Garlic Herb Spread"
+      ],
+      "prepTime": 15,
+      "isChefSpecial": true,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": false
+    },
+    {
+      "id": "food_3",
+      "name": "Spicy Tandoori Paneer Wrap",
+      "description": "Fresh paneer cubes marinated in rich tandoori spices, grilled to perfection, and wrapped in a soft whole wheat tortilla with mint chutney.",
+      "price": 169,
+      "image": "https://images.unsplash.com/photo-1626700051175-6518c4793f4f?w=600&auto=format&fit=crop&q=80",
+      "category": "burgers-wraps",
+      "ingredients": [
+        "Tandoori Paneer",
+        "Whole Wheat Tortilla",
+        "Onions",
+        "Bell Peppers",
+        "Mint Chutney"
+      ],
+      "prepTime": 10,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_4",
+      "name": "Cheesy Egg & Avocado Wrap",
+      "description": "Fluffy scrambled eggs, sliced creamy Haas avocados, grated mozzarella, and high-quality salsa wrapped in an organic spinach tortilla.",
+      "price": 159,
+      "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&auto=format&fit=crop&q=80",
+      "category": "burgers-wraps",
+      "ingredients": [
+        "Scrambled Eggs",
+        "Avocado",
+        "Mozzarella",
+        "Salsa",
+        "Spinach Tortilla"
+      ],
+      "prepTime": 8,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": false
+    },
+    {
+      "id": "food_5",
+      "name": "Smoked BBQ Bacon Burger",
+      "description": "Gourmet charcoal-grilled lamb patty smothered in smoky hickory BBQ sauce, topped with crispy turkey bacon and caramelized onions.",
+      "price": 299,
+      "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=600&auto=format&fit=crop&q=80",
+      "category": "burgers-wraps",
+      "ingredients": [
+        "Grilled Lamb Patty",
+        "Hickory BBQ Sauce",
+        "Crispy Turkey Bacon",
+        "Caramelized Onions",
+        "Cheddar Cheese"
+      ],
+      "prepTime": 18,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": false
+    },
+    {
+      "id": "food_6",
+      "name": "Crunchy Falafel Wrap",
+      "description": "Golden-fried herb falafel balls nestled in warm pita bread with shredded cabbage, pickled cucumbers, and rich Mediterranean tahini sauce.",
+      "price": 149,
+      "image": "https://images.unsplash.com/photo-1603052875302-d376b7c0638a?w=600&auto=format&fit=crop&q=80",
+      "category": "burgers-wraps",
+      "ingredients": [
+        "Herb Falafel",
+        "Pita Bread",
+        "Shredded Cabbage",
+        "Pickles",
+        "Tahini Sauce",
+        "Hummus"
+      ],
+      "prepTime": 10,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_7",
+      "name": "Tex-Mex Spicy Chicken Wrap",
+      "description": "Fajita-style grilled chicken strips with sweet bell peppers, jalapeños, black beans, sweet corn, and spicy chipotle sauce.",
+      "price": 179,
+      "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=600&auto=format&fit=crop&q=80",
+      "category": "burgers-wraps",
+      "ingredients": [
+        "Grilled Chicken Strips",
+        "Bell Peppers",
+        "Jalapeños",
+        "Chipotle Sauce",
+        "Tortilla"
+      ],
+      "prepTime": 12,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": false
+    },
+    {
+      "id": "food_8",
+      "name": "Classic Margherita Pizza",
+      "description": "Stone-baked thin crust topped with fresh marinara sauce, premium buffalo mozzarella cheese, aromatic basil leaves, and a drizzle of extra virgin olive oil.",
+      "price": 279,
+      "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=600&auto=format&fit=crop&q=80",
+      "category": "pizzas-pastas",
+      "ingredients": [
+        "Hand-tossed Dough",
+        "Marinara Sauce",
+        "Buffalo Mozzarella",
+        "Fresh Basil",
+        "Olive Oil"
+      ],
+      "prepTime": 15,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_9",
+      "name": "Paneer Tikka Supreme Pizza",
+      "description": "Fusion delight loaded with smoky tandoori paneer cubes, red onions, capsicum, cherry tomatoes, and mint mayo drizzle on a crispy crust.",
+      "price": 349,
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&auto=format&fit=crop&q=80",
+      "category": "pizzas-pastas",
+      "ingredients": [
+        "Pizza Dough",
+        "Tandoori Paneer",
+        "Capsicum",
+        "Red Onions",
+        "Mozzarella",
+        "Mint Mayo"
+      ],
+      "prepTime": 15,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_10",
+      "name": "Ultimate Pepperoni Pizza",
+      "description": "Double layer of spiced spicy beef pepperoni slices, rich marinara sauce, and loaded mozzarella cheese over a hand-stretched crust.",
+      "price": 399,
+      "image": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?w=600&auto=format&fit=crop&q=80",
+      "category": "pizzas-pastas",
+      "ingredients": [
+        "Hand-stretched Crust",
+        "Marinara Sauce",
+        "Spiced Pepperoni",
+        "Double Mozzarella"
+      ],
+      "prepTime": 14,
+      "isBestSeller": true,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": false
+    },
+    {
+      "id": "food_11",
+      "name": "Creamy Chicken Alfredo Pasta",
+      "description": "Fettuccine pasta tossed in a rich, buttery, freshly made Parmesan garlic cream sauce, topped with succulent flame-grilled chicken breast slices.",
+      "price": 299,
+      "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=600&auto=format&fit=crop&q=80",
+      "category": "pizzas-pastas",
+      "ingredients": [
+        "Fettuccine Pasta",
+        "Parmesan Cheese",
+        "Heavy Butter & Cream",
+        "Garlic",
+        "Grilled Chicken"
+      ],
+      "prepTime": 15,
+      "isChefSpecial": true,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": false
+    },
+    {
+      "id": "food_12",
+      "name": "Spicy Arrabiata Pasta (Veg)",
+      "description": "Penne pasta tossed in a hot, fiery sauce made of tomatoes, red chili peppers, fresh garlic, black olives, and Italian herbs.",
+      "price": 229,
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=600&auto=format&fit=crop&q=80",
+      "category": "pizzas-pastas",
+      "ingredients": [
+        "Penne Pasta",
+        "Tomato Concasse",
+        "Red Chili Flakes",
+        "Garlic",
+        "Black Olives",
+        "Herbs"
+      ],
+      "prepTime": 10,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_13",
+      "name": "Garden Pesto & Mushroom Pasta",
+      "description": "Fusilli pasta coated with vibrant homemade basil pesto, sautéed button mushrooms, toasted pine nuts, and finished with fresh Pecorino Romano cheese.",
+      "price": 269,
+      "image": "https://images.unsplash.com/photo-1595295333158-4742f28fbd85?w=600&auto=format&fit=crop&q=80",
+      "category": "pizzas-pastas",
+      "ingredients": [
+        "Fusilli Pasta",
+        "Fresh Basil Pesto",
+        "Button Mushrooms",
+        "Pine Nuts",
+        "Pecorino Romano"
+      ],
+      "prepTime": 12,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_14",
+      "name": "Royal Butter Chicken",
+      "description": "Tandoori-grilled tikkas of boneless chicken simmered in a velvet-smooth, aromatic tomato, cream, and butter gravy, scented with kasuri methi.",
+      "price": 329,
+      "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&auto=format&fit=crop&q=80",
+      "category": "indian-classics",
+      "ingredients": [
+        "Boneless Chicken Tikka",
+        "Butter-Tomato Gravy",
+        "Fresh Cream",
+        "Kasuri Methi",
+        "Spices"
+      ],
+      "prepTime": 20,
+      "isBestSeller": true,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": false
+    },
+    {
+      "id": "food_15",
+      "name": "Paneer Butter Masala",
+      "description": "Soft cottage cheese cubes cooked in a rich, creamy, and mildly sweet gravy made of butter, tomatoes, cashews, and traditional spices.",
+      "price": 269,
+      "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&auto=format&fit=crop&q=80",
+      "category": "indian-classics",
+      "ingredients": [
+        "Cottage Cheese (Paneer)",
+        "Cashew-Tomato Gravy",
+        "Cream",
+        "Spices",
+        "Butter"
+      ],
+      "prepTime": 15,
+      "isChefSpecial": true,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_16",
+      "name": "Hyderabadi Veg Biryani",
+      "description": "Fragrant basmati rice layered with slow-cooked seasonal vegetables in a saffron-infused spicy gravy, garnished with fried onions and mint.",
+      "price": 249,
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&auto=format&fit=crop&q=80",
+      "category": "indian-classics",
+      "ingredients": [
+        "Basmati Rice",
+        "Assorted Vegetables",
+        "Saffron",
+        "Mint & Coriander",
+        "Fried Onions",
+        "Raita"
+      ],
+      "prepTime": 25,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_17",
+      "name": "Slow-Cooked Dal Makhani",
+      "description": "Whole black lentils and red kidney beans slow-cooked overnight with spices, butter, and cream, yielding an authentic buttery earthy texture.",
+      "price": 199,
+      "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600&auto=format&fit=crop&q=80",
+      "category": "indian-classics",
+      "ingredients": [
+        "Black Lentils (Urad Dal)",
+        "Kidney Beans",
+        "Butter",
+        "Cream",
+        "Slow Wood-fired heat"
+      ],
+      "prepTime": 18,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_18",
+      "name": "Premium Butter Garlic Naan",
+      "description": "Traditional leavened flatbread made of refined flour, cooked in clay tandoor oven, brushed generously with melted butter and fresh minced garlic.",
+      "price": 69,
+      "image": "https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=600&auto=format&fit=crop&q=80",
+      "category": "indian-classics",
+      "ingredients": [
+        "Refined Flour",
+        "Minced Garlic",
+        "Butter",
+        "Yogurt",
+        "Clay Tandoor baked"
+      ],
+      "prepTime": 5,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_19",
+      "name": "Smoky Murgh Tikka (6 Pcs)",
+      "description": "Juicy chicken chunks marinated in yogurt, red chili paste, lemon, mustard oil, and grilled in tandoor to achieve smoky perfection.",
+      "price": 289,
+      "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600&auto=format&fit=crop&q=80",
+      "category": "indian-classics",
+      "ingredients": [
+        "Boneless Chicken Chunks",
+        "Spicy Yogurt Marinade",
+        "Mustard Oil",
+        "Lemon Juice"
+      ],
+      "prepTime": 15,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_20",
+      "name": "Schezwan Hakka Noodles",
+      "description": "Stir-fried wheat noodles tossed with crisp cabbage, julienned carrots, bell peppers, spring onion, and our fiery house Schezwan chili paste.",
+      "price": 189,
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=600&auto=format&fit=crop&q=80",
+      "category": "chinese-starters",
+      "ingredients": [
+        "Wheat Noodles",
+        "Schezwan Sauce",
+        "Cabbage",
+        "Carrot",
+        "Spring Onion",
+        "Garlic"
+      ],
+      "prepTime": 12,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_21",
+      "name": "Crispy Honey Chilli Potatoes",
+      "description": "Crispy fried finger-cut potatoes glazed with a sweet and spicy chili honey sauce, sprinkled with toasted sesame seeds and chopped scallions.",
+      "price": 179,
+      "image": "https://images.unsplash.com/photo-1518013041207-6c37c3f24c0d?w=600&auto=format&fit=crop&q=80",
+      "category": "chinese-starters",
+      "ingredients": [
+        "Finger-cut Potatoes",
+        "Honey",
+        "Chili Sauce",
+        "Sesame Seeds",
+        "Scallions"
+      ],
+      "prepTime": 10,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_22",
+      "name": "Wok-Tossed Chilli Chicken",
+      "description": "A popular Indo-Chinese dry appetizer featuring crispy chicken chunks tossed with diced onions, crunchy bell peppers, green chilies, and soy-garlic sauce.",
+      "price": 249,
+      "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=600&auto=format&fit=crop&q=80",
+      "category": "chinese-starters",
+      "ingredients": [
+        "Chicken Chunks",
+        "Soy Sauce",
+        "Chili",
+        "Capsicum",
+        "Onion",
+        "Garlic"
+      ],
+      "prepTime": 12,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": false
+    },
+    {
+      "id": "food_23",
+      "name": "Golden Spring Rolls (4 Pcs)",
+      "description": "Crispy fried paper-thin rolls packed with seasoned shredded cabbage, glass noodles, carrots, and mushrooms, served with sweet plum sauce.",
+      "price": 149,
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=600&auto=format&fit=crop&q=80",
+      "category": "chinese-starters",
+      "ingredients": [
+        "Spring Roll Wrappers",
+        "Glass Noodles",
+        "Shredded Cabbage",
+        "Mushrooms",
+        "Plum Sauce"
+      ],
+      "prepTime": 8,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_24",
+      "name": "Classic Gobi Manchurian",
+      "description": "Deep-fried battered cauliflower florets tossed in an insanely flavorful sweet, tangy, and slightly spicy Manchurian soy sauce base.",
+      "price": 169,
+      "image": "https://images.unsplash.com/photo-1601050690597-df056fb49785?w=600&auto=format&fit=crop&q=80",
+      "category": "chinese-starters",
+      "ingredients": [
+        "Cauliflower Florets",
+        "Manchurian Sauce",
+        "Soy Sauce",
+        "Spring Onion",
+        "Ginger-Garlic Paste"
+      ],
+      "prepTime": 12,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_25",
+      "name": "Steamed Crystal Dumplings (6 Pcs)",
+      "description": "Handcrafted translucent wrappers filled with minced exotic garden vegetables, steamed and served with roasted garlic chili crisp dip.",
+      "price": 199,
+      "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600&auto=format&fit=crop&q=80",
+      "category": "chinese-starters",
+      "ingredients": [
+        "Wheat Starch Flour Wrapper",
+        "Broccoli",
+        "Water Chestnut",
+        "Sweet Corn",
+        "Chili Crisp"
+      ],
+      "prepTime": 15,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_26",
+      "name": "Hot Chocolate Fudge",
+      "description": "Two rich scoops of premium vanilla ice cream layered with hot, thick chocolate fudge, roasted cashew nuts, and finished with a cherry.",
+      "price": 159,
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&auto=format&fit=crop&q=80",
+      "category": "desserts-drinks",
+      "ingredients": [
+        "Vanilla Ice Cream",
+        "Hot Chocolate Fudge Sauce",
+        "Roasted Cashews",
+        "Maraschino Cherry"
+      ],
+      "prepTime": 5,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_27",
+      "name": "Sizzling Brownie with Ice Cream",
+      "description": "Freshly baked dark chocolate walnut brownie served on a hot sizzling iron plate, topped with vanilla ice cream and pouring chocolate sauce.",
+      "price": 199,
+      "image": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=600&auto=format&fit=crop&q=80",
+      "category": "desserts-drinks",
+      "ingredients": [
+        "Walnut Brownie",
+        "Vanilla Scoop",
+        "Warm Hot Fudge",
+        "Sizzling Iron Skillet base"
+      ],
+      "prepTime": 8,
+      "isChefSpecial": true,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_28",
+      "name": "Warm Gulab Jamun (3 Pcs)",
+      "description": "Golden-fried milk solid dumplings soaked in a warm cardamom and saffron scented sugar syrup, garnished with pistachio slivers.",
+      "price": 99,
+      "image": "https://images.unsplash.com/photo-1517244683807-7ae58e28a0fe?w=600&auto=format&fit=crop&q=80",
+      "category": "desserts-drinks",
+      "ingredients": [
+        "Milk Solids (Khoya)",
+        "Cardamom Syrup",
+        "Saffron",
+        "Pistachio Slivers"
+      ],
+      "prepTime": 4,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_29",
+      "name": "Traditional Kesar Mango Lassi",
+      "description": "Rich, creamy cooling yogurt shake blended with sweet Alphonso mango pulp, flavored with cardamom, and topped with authentic Kashmiri saffron.",
+      "price": 119,
+      "image": "https://images.unsplash.com/photo-1546173159-319807584405?w=600&auto=format&fit=crop&q=80",
+      "category": "desserts-drinks",
+      "ingredients": [
+        "Yogurt (Curd)",
+        "Alphonso Mango Pulp",
+        "Cardamom Powder",
+        "Kashmiri Saffron Strands"
+      ],
+      "prepTime": 5,
+      "isBestSeller": true,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_30",
+      "name": "Fresh Mint Mojito",
+      "description": "Zesty refreshing cooler made with muddled fresh mint leaves, lime wedges, pure cane sugar, topped with sparkling soda and ice.",
+      "price": 109,
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&auto=format&fit=crop&q=80",
+      "category": "desserts-drinks",
+      "ingredients": [
+        "Fresh Mint Leaves",
+        "Lime Wedges",
+        "Cane Sugar Syrup",
+        "Club Soda",
+        "Crushed Ice"
+      ],
+      "prepTime": 4,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_31",
+      "name": "Creamy Oreo Milkshake",
+      "description": "Thick, creamy blend of cold milk, vanilla ice cream, and chocolate Oreo cookies, loaded with whipped cream and crushed cookie crumbles.",
+      "price": 149,
+      "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&auto=format&fit=crop&q=80",
+      "category": "desserts-drinks",
+      "ingredients": [
+        "Oreo Cookies",
+        "Whole Milk",
+        "Vanilla Ice Cream",
+        "Whipped Cream",
+        "Chocolate Drizzle"
+      ],
+      "prepTime": 5,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_32",
+      "name": "New York Baked Blueberry Cheesecake",
+      "description": "Classic dense, smooth cream cheese filling baked on a graham cracker crust, topped with a luscious sweet blueberry compote layer.",
+      "price": 219,
+      "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600&auto=format&fit=crop&q=80",
+      "category": "desserts-drinks",
+      "ingredients": [
+        "Philadelphia Cream Cheese",
+        "Blueberry Compote",
+        "Graham Cracker Crust",
+        "Butter",
+        "Lemon Zest"
+      ],
+      "prepTime": 6,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_33",
+      "name": "Avocado Quinoa Salad (Veg)",
+      "description": "Fresh organic Hass avocado wedges paired with red quinoa, cherry tomatoes, cucumbers, bell peppers, lemon-olive oil dressing, and a sprinkle of toasted pumpkin seeds.",
+      "price": 189,
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&auto=format&fit=crop&q=80",
+      "category": "healthy-foods",
+      "ingredients": [
+        "Avocado",
+        "Quinoa",
+        "Cherry Tomatoes",
+        "Cucumbers",
+        "Bell Peppers",
+        "Lemon Juice",
+        "Olive Oil",
+        "Pumpkin Seeds"
+      ],
+      "prepTime": 8,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_34",
+      "name": "High Protein Grilled Chicken Salad",
+      "description": "Tender house-grilled chicken breast slices served over organic baby spinach, fresh baby lettuce, toasted almonds, shredded carrots, and a balsamic reduction.",
+      "price": 249,
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&auto=format&fit=crop&q=80",
+      "category": "healthy-foods",
+      "ingredients": [
+        "Grilled Chicken Breast",
+        "Baby Spinach",
+        "Baby Lettuce",
+        "Almonds",
+        "Carrots",
+        "Balsamic Dressing"
+      ],
+      "prepTime": 12,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": false
+    },
+    {
+      "id": "food_35",
+      "name": "Keto Paneer & Broccoli Bowl (Veg)",
+      "description": "Golden-seared low-fat cottage cheese (paneer) cubes tossed with broccoli florets, zucchini spirals, organic mushrooms, and toasted white sesame seeds in cold-pressed extra virgin avocado oil.",
+      "price": 229,
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&auto=format&fit=crop&q=80",
+      "category": "healthy-foods",
+      "ingredients": [
+        "Low-fat Cottage Cheese (Paneer)",
+        "Broccoli Florets",
+        "Zucchini Spirals",
+        "Button Mushrooms",
+        "Avocado Oil",
+        "Sesame Seeds"
+      ],
+      "prepTime": 10,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    },
+    {
+      "id": "food_36",
+      "name": "Cold-Pressed Green Power Juice (Veg)",
+      "description": "Nutrient-rich extraction of leafy green kale, fresh celery ribs, cooling organic cucumber, crisp green apple, zesty raw ginger, and wild mountain mint.",
+      "price": 139,
+      "image": "https://images.unsplash.com/photo-1610970881699-44a5587caaec?w=600&auto=format&fit=crop&q=80",
+      "category": "healthy-foods",
+      "ingredients": [
+        "Organic Kale",
+        "Celery Ribs",
+        "Organic Cucumber",
+        "Green Apple",
+        "Zesty Ginger",
+        "Fresh Mint"
+      ],
+      "prepTime": 5,
+      "createdAt": "2026-07-06T12:56:18.232Z",
+      "isVeg": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_bqe9fvc",
+      "userId": "u_ia6k9xf",
+      "customerName": "dharshini",
+      "items": [
+        {
+          "foodId": "food_1",
+          "name": "Maharaja Veg Burger",
+          "price": 189,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80"
+        }
+      ],
+      "amount": 229,
+      "address": {
+        "name": "dharshini",
+        "street": "Pantheon Road",
+        "city": "Chennai",
+        "state": "tamilnadu",
+        "zipCode": "560001",
+        "phone": "1234567890"
+      },
+      "status": "Food Processing",
+      "payment": false,
+      "createdAt": "2026-07-06T15:53:52.900Z",
+      "scheduledTime": "Immediate",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ord_u6urhpw",
+      "userId": "u_ia6k9xf",
+      "customerName": "dharshini",
+      "items": [
+        {
+          "foodId": "food_1",
+          "name": "Maharaja Veg Burger",
+          "price": 189,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80"
+        },
+        {
+          "foodId": "food_2",
+          "name": "Crispy Double Chicken Burger",
+          "price": 249,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?w=600&auto=format&fit=crop&q=80"
+        },
+        {
+          "foodId": "food_4",
+          "name": "Cheesy Egg & Avocado Wrap",
+          "price": 159,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&auto=format&fit=crop&q=80"
+        },
+        {
+          "foodId": "food_6",
+          "name": "Crunchy Falafel Wrap",
+          "price": 149,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1603052875302-d376b7c0638a?w=600&auto=format&fit=crop&q=80"
+        }
+      ],
+      "amount": 786,
+      "address": {
+        "name": "dharshini",
+        "street": "Pantheon Road",
+        "city": "Chennai",
+        "state": "Karnataka",
+        "zipCode": "560001",
+        "phone": "2458865689"
+      },
+      "status": "Food Processing",
+      "payment": false,
+      "createdAt": "2026-07-06T15:55:15.650Z",
+      "scheduledTime": "Immediate",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ord_xf8qamq",
+      "userId": "u_ia6k9xf",
+      "customerName": "dharshini",
+      "items": [
+        {
+          "foodId": "food_1",
+          "name": "Maharaja Veg Burger",
+          "price": 189,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80"
+        },
+        {
+          "foodId": "food_2",
+          "name": "Crispy Double Chicken Burger",
+          "price": 249,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?w=600&auto=format&fit=crop&q=80"
+        },
+        {
+          "foodId": "food_4",
+          "name": "Cheesy Egg & Avocado Wrap",
+          "price": 159,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&auto=format&fit=crop&q=80"
+        },
+        {
+          "foodId": "food_6",
+          "name": "Crunchy Falafel Wrap",
+          "price": 149,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1603052875302-d376b7c0638a?w=600&auto=format&fit=crop&q=80"
+        }
+      ],
+      "amount": 786,
+      "address": {
+        "name": "dharshini",
+        "street": "Pantheon Road",
+        "city": "Chennai",
+        "state": "Karnataka",
+        "zipCode": "560001",
+        "phone": "1234567890"
+      },
+      "status": "Food Processing",
+      "payment": false,
+      "createdAt": "2026-07-06T16:00:32.435Z",
+      "scheduledTime": "Immediate",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ord_o9uvqmm",
+      "userId": "u_ia6k9xf",
+      "customerName": "dharshini",
+      "items": [
+        {
+          "foodId": "food_1",
+          "name": "Maharaja Veg Burger",
+          "price": 189,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80"
+        },
+        {
+          "foodId": "food_4",
+          "name": "Cheesy Egg & Avocado Wrap",
+          "price": 159,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&auto=format&fit=crop&q=80"
+        }
+      ],
+      "amount": 388,
+      "address": {
+        "name": "dharshini",
+        "street": "Pantheon Road",
+        "city": "Chennai",
+        "state": "Karnataka",
+        "zipCode": "560001",
+        "phone": "1234567890"
+      },
+      "status": "Food Processing",
+      "payment": false,
+      "createdAt": "2026-07-08T13:53:40.418Z",
+      "scheduledTime": "Immediate",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ord_el0vyqu",
+      "userId": "u_ia6k9xf",
+      "customerName": "dharshini",
+      "items": [
+        {
+          "foodId": "food_1",
+          "name": "Maharaja Veg Burger",
+          "price": 189,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80"
+        },
+        {
+          "foodId": "food_4",
+          "name": "Cheesy Egg & Avocado Wrap",
+          "price": 159,
+          "quantity": 2,
+          "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&auto=format&fit=crop&q=80"
+        }
+      ],
+      "amount": 547,
+      "address": {
+        "name": "dharshini",
+        "street": "Pantheon Road",
+        "city": "Chennai",
+        "state": "Karnataka",
+        "zipCode": "560001",
+        "phone": "1234567890"
+      },
+      "status": "Food Processing",
+      "payment": false,
+      "createdAt": "2026-07-08T18:08:07.672Z",
+      "scheduledTime": "Immediate",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ord_g7d34dd",
+      "userId": "u_ia6k9xf",
+      "customerName": "dharshini",
+      "items": [
+        {
+          "foodId": "food_1",
+          "name": "Maharaja Veg Burger",
+          "price": 189,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80"
+        },
+        {
+          "foodId": "food_2",
+          "name": "Crispy Double Chicken Burger",
+          "price": 249,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?w=600&auto=format&fit=crop&q=80"
+        },
+        {
+          "foodId": "food_16",
+          "name": "Hyderabadi Veg Biryani",
+          "price": 249,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&auto=format&fit=crop&q=80"
+        }
+      ],
+      "amount": 727,
+      "address": {
+        "name": "dharshini",
+        "street": "Pantheon Road",
+        "city": "Chennai",
+        "state": "Karnataka",
+        "zipCode": "560001",
+        "phone": "5446788942"
+      },
+      "status": "Food Processing",
+      "payment": false,
+      "createdAt": "2026-07-09T12:15:47.140Z",
+      "scheduledTime": "Immediate",
+      "paymentMethod": "Stripe"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Food Ordering System",
+  "description": "A professional food ordering and kitchen management system with secure customer checkout, dynamic admin dashboards, category management, real-time status tracking, and financial analytics.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
