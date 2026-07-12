@@ -1,4 +1,4 @@
-# 🍔 FoodDash – Food Ordering Website
+# 🍔 FoodDash – Food Ordering system 
 
 ## 📌 Overview
 
